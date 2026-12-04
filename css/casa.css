@@ -1,0 +1,199 @@
+@charset "UTF-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background-color: #141313;
+  color: #fff;
+  padding: 24px 32px;
+  min-height: 100dvh;
+}
+
+header {
+  margin-bottom: 8px;
+}
+
+header nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+nav ul li {
+  list-style: none;
+}
+
+nav ul li a,
+nav ul li button {
+  text-decoration: none;
+  font-size: 15px;
+  color: #a0a0a0;
+  background-color: #1a1919;
+  border: 1.5px solid #2c2a2a;
+  padding: 10px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.active {
+  border: 2px solid #d4af37;
+  font-weight: bold;
+  color: #fff;
+}
+
+hr {
+  background-color: #242222;
+  height: 2px;
+  border: none;
+  border-radius: 50px;
+  margin: 16px 0;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+}
+
+#topo-main {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+#pesquisa-add {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+#pesquisa-add input {
+  background-color: #1a1919;
+  border: 2px solid #2e2c2c;
+  border-radius: 10px;
+  flex: 1;
+  padding: 12px 20px;
+  font-size: 15px;
+  color: #fff;
+}
+
+#pesquisa-add button#add-prod {
+  font-size: 15px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #1a1919;
+  border: 2px solid #2e2c2c;
+  padding: 12px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+#lista-produtos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px 21px;
+}
+
+.card-produto {
+  background-color: #1a1919;
+  border: 2px solid #333030;
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.card-produto img {
+  width: 88px;
+  height: 88px;
+  flex-shrink: 0;
+  border: 1.5px solid #444040;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.prod-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.text-center {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.text-center h2 {
+  font-size: 16px;
+  font-weight: bold;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+p.loja {
+  font-size: 12px;
+  font-weight: bold;
+  color: #8e8e8e;
+}
+
+select.estado {
+  background-color: #252323;
+  border: 1px solid #3d3a3a;
+  border-radius: 5px;
+  padding: 4px 8px;
+  width: 108px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #34c759; /* cor inicial para "Ok" */
+  cursor: pointer;
+}
+
+select.estado.estado-ok {
+  color: #34c759;
+}
+
+select.estado.estado-faltapouco {
+  color: #f5c518;
+}
+
+select.estado.estado-emfalta {
+  color: #e30613;
+}
+
+p.preco {
+  font-size: 18px;
+  font-weight: bold;
+  color: #d4af37;
+  white-space: nowrap;
+}
+
+select.estado option[value="ok"] {
+  color: #34c759;
+}
+
+select.estado option[value="faltapouco"] {
+  color: #f5c518;
+}
+
+select.estado option[value="emfalta"] {
+  color: #e30613;
+}
