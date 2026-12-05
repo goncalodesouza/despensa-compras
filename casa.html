@@ -17,13 +17,13 @@
             <a href="casa.html" class="active">Despensa</a>
           </li>
           <li>
-            <a href="index.html">Lista de compras</a>
+            <a href="lista-casa.html">Lista de compras</a>
           </li>
         </ul>
       </nav>
     </header>
     <hr />
-    <main>
+    <main id="tela-despensa">
       <section id="topo-main">
         <h1>STOCKROOM</h1>
         <div id="pesquisa-add">
@@ -36,7 +36,7 @@
           <button type="button" id="add-prod">+ Produto</button>
         </div>
       </section>
-      <section id="lista-produtos">
+      <section id="grelha-despensa">
         <article class="card-produto">
           <img src="assets/imagens/placeholder.png" alt="" />
           <div class="prod-content">
@@ -219,6 +219,162 @@
         </article>
       </section>
     </main>
+    <!--
+    <section id="tela-lista-compras" hidden>
+      <section id="lista-compras-header">
+        <h1>STOCKROOM</h1>
+        <nav>
+          <ul>
+            <li>
+              <button type="button">Tudo</button>
+            </li>
+            <li>
+              <button type="button">Continente</button>
+            </li>
+            <li>
+              <button type="button">Intermaché</button>
+            </li>
+          </ul>
+        </nav>
+      </section>
+      <hr />
+      <section id="lista-compras-main">
+        <article id="main-topo">
+          <h2>Lista:</h2>
+          <select name="falta" id="falta">
+            <option value="FaltaPouco">Falta pouco</option>
+            <option value="Todos">Todos</option>
+          </select>
+        </article>
+        <div id="lista-produtos">
+          <article class="produto">
+            <img src="assets/imagens/placeholder.png" alt="" />
+            <div class="prod-content">
+              <div class="prod-text">
+                <h3>Nome do produto</h3>
+                <p class="loja">Loja</p>
+                <p class="estado">Estado</p>
+              </div>
+              <strong class="preco">9,99€</strong>
+            </div>
+          </article>
+          <article class="produto">
+            <img src="assets/imagens/placeholder.png" alt="" />
+            <div class="prod-content">
+              <div class="prod-text">
+                <h3>Nome do produto</h3>
+                <p class="loja">Loja</p>
+                <p class="estado">Estado</p>
+              </div>
+              <strong class="preco">9,99€</strong>
+            </div>
+          </article>
+          <article class="produto">
+            <img src="assets/imagens/placeholder.png" alt="" />
+            <div class="prod-content">
+              <div class="prod-text">
+                <h3>Nome do produto</h3>
+                <p class="loja">Loja</p>
+                <p class="estado">Estado</p>
+              </div>
+              <strong class="preco">9,99€</strong>
+            </div>
+          </article>
+          <article class="produto">
+            <img src="assets/imagens/placeholder.png" alt="" />
+            <div class="prod-content">
+              <div class="prod-text">
+                <h3>Nome do produto</h3>
+                <p class="loja">Loja</p>
+                <p class="estado">Estado</p>
+              </div>
+              <strong class="preco">9,99€</strong>
+            </div>
+          </article>
+          <article class="produto">
+            <img src="assets/imagens/placeholder.png" alt="" />
+            <div class="prod-content">
+              <div class="prod-text">
+                <h3>Nome do produto</h3>
+                <p class="loja">Loja</p>
+                <p class="estado">Estado</p>
+              </div>
+              <strong class="preco">9,99€</strong>
+            </div>
+          </article>
+          <article class="produto">
+            <img src="assets/imagens/placeholder.png" alt="" />
+            <div class="prod-content">
+              <div class="prod-text">
+                <h3>Nome do produto</h3>
+                <p class="loja">Loja</p>
+                <p class="estado">Estado</p>
+              </div>
+              <strong class="preco">9,99€</strong>
+            </div>
+          </article>
+          <article class="produto">
+            <img src="assets/imagens/placeholder.png" alt="" />
+            <div class="prod-content">
+              <div class="prod-text">
+                <h3>Nome do produto</h3>
+                <p class="loja">Loja</p>
+                <p class="estado">Estado</p>
+              </div>
+              <strong class="preco">9,99€</strong>
+            </div>
+          </article>
+          <article class="produto">
+            <img src="assets/imagens/placeholder.png" alt="" />
+            <div class="prod-content">
+              <div class="prod-text">
+                <h3>Nome do produto</h3>
+                <p class="loja">Loja</p>
+                <p class="estado">Estado</p>
+              </div>
+              <strong class="preco">9,99€</strong>
+            </div>
+          </article>
+          <article class="produto">
+            <img src="assets/imagens/placeholder.png" alt="" />
+            <div class="prod-content">
+              <div class="prod-text">
+                <h3>Nome do produto</h3>
+                <p class="loja">Loja</p>
+                <p class="estado">Estado</p>
+              </div>
+              <strong class="preco">9,99€</strong>
+            </div>
+          </article>
+          <article class="produto">
+            <img src="assets/imagens/placeholder.png" alt="" />
+            <div class="prod-content">
+              <div class="prod-text">
+                <h3>Nome do produto</h3>
+                <p class="loja">Loja</p>
+                <p class="estado">Estado</p>
+              </div>
+              <strong class="preco">9,99€</strong>
+            </div>
+          </article>
+          <article class="produto">
+            <img src="assets/imagens/placeholder.png" alt="" />
+            <div class="prod-content">
+              <div class="prod-text">
+                <h3>Nome do produto</h3>
+                <p class="loja">Loja</p>
+                <p class="estado">Estado</p>
+              </div>
+              <strong class="preco">9,99€</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+      <footer>
+        <p id="total">Total: <strong id="preco-total">45,95€</strong></p>
+      </footer>
+    </section>
+    -->
     <script src="js/dados.js"></script>
     <script src="js/lista-compras.js"></script>
     <script src="js/casa.js"></script>

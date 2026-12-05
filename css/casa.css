@@ -12,12 +12,12 @@ body {
   flex-direction: column;
   background-color: #141313;
   color: #fff;
-  padding: 24px 32px;
   min-height: 100dvh;
 }
 
 header {
   margin-bottom: 8px;
+  padding: 24px 32px;
 }
 
 header nav ul {
@@ -59,6 +59,7 @@ hr {
 main {
   display: flex;
   flex-direction: column;
+  padding: 24px 32px;
 }
 
 #topo-main {
@@ -75,7 +76,6 @@ h1 {
 #pesquisa-add {
   display: flex;
   gap: 16px;
-  margin-bottom: 24px;
 }
 
 #pesquisa-add input {
@@ -100,13 +100,16 @@ h1 {
   white-space: nowrap;
 }
 
+#grelha-despensa,
 #lista-produtos {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 18px 21px;
+  margin-top: 24px;
 }
 
-.card-produto {
+.card-produto,
+.produto {
   background-color: #1a1919;
   border: 2px solid #333030;
   border-radius: 10px;
@@ -116,7 +119,8 @@ h1 {
   gap: 14px;
 }
 
-.card-produto img {
+.card-produto img,
+.produto img {
   width: 88px;
   height: 88px;
   flex-shrink: 0;
@@ -134,14 +138,16 @@ h1 {
   gap: 8px;
 }
 
-.text-center {
+.text-center,
+.prod-text {
   display: flex;
   flex-direction: column;
   gap: 6px;
   min-width: 0;
 }
 
-.text-center h2 {
+.text-center h2,
+.produto h3 {
   font-size: 16px;
   font-weight: bold;
   white-space: nowrap;
@@ -179,7 +185,8 @@ select.estado.estado-emfalta {
   color: #e30613;
 }
 
-p.preco {
+p.preco,
+strong.preco {
   font-size: 18px;
   font-weight: bold;
   color: #d4af37;
@@ -196,4 +203,66 @@ select.estado option[value="faltapouco"] {
 
 select.estado option[value="emfalta"] {
   color: #e30613;
+}
+
+#tela-lista-compras {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+[hidden] {
+  display: none;
+}
+#lista-compras-header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px 32px;
+}
+#lista-compras-header nav ul {
+  display: flex;
+  gap: 10px;
+}
+#main-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 32px;
+}
+#falta {
+  font-size: 15px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #1a1919;
+  border: 2px solid #2e2c2c;
+  padding: 6px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+#lista-produtos {
+  padding: 24px 32px;
+}
+footer {
+  margin-top: 24px;
+  background-color: #1a1919;
+  height: 100px;
+  border-top-left-radius: 35px;
+  border-top-right-radius: 35px;
+  padding-right: 24px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+}
+footer p {
+  font-size: 22px;
+  font-weight: 600;
+}
+footer p strong {
+  font-size: 55px;
+  font-weight: bold;
+  font-style: italic;
+  color: rgb(212, 175, 55);
 }
