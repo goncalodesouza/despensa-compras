@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STOCKROOM</title>
+    <link rel="stylesheet" href="tela-casa.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li>
+            <button type="button" id="desp-btn" class="ativo">Despensa</button>
+          </li>
+          <li>
+            <button type="button" id="list-btn">Lista de compras</button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <hr />
+    <section id="vista-despensa">
+      <main>
+        <section id="main-topo">
+          <h1>STOCKROOM</h1>
+          <div id="pesquisa-botao">
+            <input
+              type="search"
+              name="pesquisa"
+              id="pesquisa"
+              placeholder="Procurar produto..."
+            />
+            <button type="button" id="addProd-btn">+ Produto</button>
+          </div>
+        </section>
+        <section id="lista-prod">
+          <div class="produto">
+            <img src="" alt="" />
+            <div class="prod-conteudo">
+              <div class="nome-loja">
+                <h2>Nome do produto</h2>
+                <p class="loja">Loja</p>
+              </div>
+              <div class="estado-preco">
+                <select name="estado" class="estado">
+                  <option value="ok" class="ok">Ok</option>
+                  <option value="faltaPouco" class="faltaPouco">
+                    Falta Pouco
+                  </option>
+                  <option value="emFalta" class="emFalta">Em Falta</option>
+                </select>
+                <p class="preco">9,99€</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </section>
+    <section id="vista-lista-compras" hidden>
+      <main id="lista-main">
+        <section id="lista-main-topo">
+          <h1>STOCKROOM</h1>
+          <nav>
+            <ul>
+              <li>
+                <button type="button" id="tudo-btn" class="ativo">Tudo</button>
+              </li>
+              <li>
+                <button type="button">Continente</button>
+              </li>
+              <li>
+                <button type="button">Intermarché</button>
+              </li>
+            </ul>
+            <select name="emFalta-Tudos" id="emFalta-Todos">
+              <option value="emFalta">Em falta</option>
+              <option value="todos" selected>Todos</option>
+            </select>
+          </nav>
+        </section>
+        <section id="lista-compras-prod">
+          <div class="produto-compras">
+            <img src="" alt="" />
+            <div class="prod-conteudo">
+              <div class="nome-loja">
+                <h2>Nome do produto</h2>
+                <p class="loja">Loja</p>
+              </div>
+              <div class="estado-preco">
+                <select name="estado" class="estado">
+                  <option value="ok" class="ok">Ok</option>
+                  <option value="faltaPouco" class="faltaPouco">
+                    Falta Pouco
+                  </option>
+                  <option value="emFalta" class="emFalta">Em Falta</option>
+                </select>
+                <p class="preco">9,99€</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <p id="preco-total">Total: <strong>199,99€</strong></p>
+      </footer>
+    </section>
+  </body>
+</html>

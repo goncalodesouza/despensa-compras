@@ -1,0 +1,365 @@
+@charset "UTF-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  background-color: #141313;
+  color: #ffffff;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  height: 100dvh;
+  overflow: hidden;
+  padding: 24px 24px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 14px;
+}
+
+header {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+header nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+li {
+  list-style: none;
+}
+
+header li button {
+  background-color: #1a1919;
+  color: #a0a0a0;
+  border: 2px solid #2c2a2a;
+  border-radius: 10px;
+  height: 42px;
+  width: 140px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+header li button.ativo {
+  font-weight: bold;
+  color: #ffffff;
+  border: 2px solid #d4af37;
+}
+
+hr {
+  background-color: #242222;
+  width: 100%;
+  height: 2px;
+  border: none;
+  border-radius: 50px;
+  flex-shrink: 0;
+}
+
+/* ================= DESPENSA ================= */
+
+#vista-despensa {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 24px;
+}
+
+#vista-despensa main,
+main {
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+#main-topo {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+#pesquisa-botao {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+}
+
+#pesquisa {
+  background-color: #1a1919;
+  color: #ffffff;
+  border: 2px solid #2e2c2c;
+  border-radius: 10px;
+  font-size: 15px;
+  padding: 10px;
+  min-width: 0;
+  width: 100%;
+}
+
+#pesquisa::placeholder {
+  color: #888888;
+}
+
+#addProd-btn {
+  background-color: #1a1919;
+  color: #ffffff;
+  border: 2px solid #2e2c2c;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 10px 14px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+#lista-prod {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  align-content: start;
+  align-items: start;
+  gap: 15px;
+  padding-right: 4px;
+}
+
+.produto {
+  background-color: #1a1919;
+  border: 2px solid #333030;
+  border-radius: 10px;
+  padding: 10px;
+  width: 100%;
+  height: 116px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.produto img {
+  width: 88px;
+  height: 88px;
+  border: 2px solid #444040;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.prod-conteudo {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.nome-loja {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+h2 {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.loja {
+  font-size: 12px;
+  font-weight: bold;
+  color: #8e8e8e;
+}
+
+.estado-preco {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+select {
+  background-color: #252323;
+  color: #ffffff;
+  border: 2px solid #3d3a3a;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 3px 6px;
+}
+
+.ok {
+  color: #34c759;
+}
+
+.faltaPouco {
+  color: #f5c518;
+}
+
+.emFalta {
+  color: #e30613;
+}
+
+.preco {
+  font-size: 20px;
+  font-weight: bold;
+  color: #d4af37;
+  white-space: nowrap;
+}
+
+/* ================= LISTA DE COMPRAS ================= */
+
+#vista-lista-compras {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+#lista-main {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#lista-main-topo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+#lista-main-topo nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+#lista-main-topo nav ul {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#lista-main-topo button,
+#lista-main-topo nav select {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border: 2px solid transparent;
+  border-radius: 50px;
+  color: #a0a0a0;
+  background-color: #1a1919;
+  box-shadow: 1px 1px 3px rgba(255, 255, 255, 0.25);
+  cursor: pointer;
+}
+
+#lista-main-topo button.ativo {
+  font-weight: bold;
+  color: #ffffff;
+  border: 2px solid #d4af37;
+}
+
+#lista-compras-prod {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  align-content: start;
+  align-items: start;
+  gap: 15px;
+  padding: 0 5px 16px;
+}
+
+.produto-compras {
+  background-color: #1a1919;
+  border: 2px solid #333030;
+  border-left: 10px solid #44ff00;
+  border-right: 10px solid #ffff00;
+  border-radius: 10px;
+  padding: 10px;
+  width: 100%;
+  height: 116px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.produto-compras img {
+  width: 88px;
+  height: 88px;
+  border: 2px solid #444040;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+#vista-lista-compras footer {
+  margin: 0 -24px;
+  width: calc(100% + 48px);
+  flex-shrink: 0;
+  background-color: #1a1919;
+  border-top: 2px solid #444040;
+  border-top-right-radius: 36px;
+  border-top-left-radius: 36px;
+  padding: 10px 24px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+#preco-total {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+#preco-total strong {
+  font-size: 52px;
+  font-style: italic;
+  color: #d4af37;
+}
