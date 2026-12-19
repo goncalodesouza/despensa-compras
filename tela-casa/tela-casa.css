@@ -363,3 +363,97 @@ select {
   font-style: italic;
   color: #d4af37;
 }
+
+#pop-up {
+  background-color: #141313;
+  border: 2px solid #444040;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 365px;
+  height: 371px;
+}
+
+#esc-img {
+  background-color: #1a1919;
+  border: 2px solid #333030;
+  border-radius: 10px;
+  padding: 10px;
+  width: 317px;
+  height: 152px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#esc-img label {
+  text-align: center;
+  font-size: 11px;
+  color: #ffffff;
+}
+#esc-img label span {
+  font-size: 8px;
+  color: #888888;
+}
+
+#imagem {
+  font-size: 0;
+}
+
+#imagem::file-selector-button {
+  font-size: 7px;
+  padding: 10px 15px;
+  background-color: #262424;
+  color: #ffffff;
+  border: 1px solid #444040;
+  border-radius: 3px;
+}
+
+form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+}
+
+form input,
+form select {
+  font-size: 7px;
+  font-weight: normal;
+  background-color: #161616;
+  color: #ffffff;
+  border: 1px solid #333030;
+  border-radius: 5px;
+  padding: 5px;
+  width: 100%;
+}
+
+form input::placeholder {
+  font-size: 7px;
+  font-weight: normal;
+  color: #ffffff;
+}
+
+#modal-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+#modal-btn button {
+  font-size: 7px;
+  font-weight: normal;
+  color: #ffffff;
+  background-color: #262424;
+  border: 1px solid #444040;
+  border-radius: 3px;
+  padding: 10px;
+}

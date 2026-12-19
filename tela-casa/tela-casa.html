@@ -26,7 +26,7 @@
       </nav>
     </header>
     <hr />
-    <section id="vista-despensa">
+    <section id="vista-despensa" hidden>
       <main>
         <section id="main-topo">
           <h1>STOCKROOM</h1>
@@ -110,6 +110,46 @@
       <footer>
         <p id="preco-total">Total: <strong>199,99€</strong></p>
       </footer>
+    </section>
+
+    <section id="pop-up">
+      <div id="esc-img">
+        <label for="imagem"
+          >Escolhe uma imagem... <br />
+          <span>(Optional)</span></label
+        >
+        <input type="file" name="imagem" id="imagem" accept="image/**" />
+      </div>
+      <form action="" method="post">
+        <input
+          type="text"
+          name="nome-prod"
+          id="nome-prod"
+          placeholder="Nome do produto..."
+        />
+        <input
+          type="text"
+          name="loja-nome"
+          id="loja-nome"
+          placeholder="Nome da loja..."
+        />
+        <select name="estado-modal" id="estado-modal">
+          <option value="" selected disabled>Estado do produto</option>
+          <option value="ok">Ok</option>
+          <option value="faltaPouco">Falta Pouco</option>
+          <option value="emFalta">Em Falta</option>
+        </select>
+        <input
+          type="number"
+          name="preco-prod"
+          id="preco-prod"
+          placeholder="Preço do produto..."
+        />
+      </form>
+      <div id="modal-btn">
+        <button type="button" id="guardar-btn">Guardar</button>
+        <button type="button" id="apagar-btn">Apagar</button>
+      </div>
     </section>
   </body>
 </html>
