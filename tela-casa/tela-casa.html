@@ -26,7 +26,7 @@
       </nav>
     </header>
     <hr />
-    <section id="vista-despensa" hidden>
+    <section id="vista-despensa">
       <main>
         <section id="main-topo">
           <h1>STOCKROOM</h1>
@@ -112,15 +112,28 @@
       </footer>
     </section>
 
-    <section id="pop-up">
+    <section id="pop-up" hidden>
+      <button type="button" id="fechar-btn" aria-label="Fechar">
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.5"
+          stroke-linecap="round"
+        >
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
       <div id="esc-img">
         <label for="imagem"
           >Escolhe uma imagem... <br />
           <span>(Optional)</span></label
         >
-        <input type="file" name="imagem" id="imagem" accept="image/**" />
+        <input type="file" name="imagem" id="imagem" accept="image/*" />
       </div>
-      <form action="" method="post">
+      <form action="" method="post" id="modal-form">
         <input
           type="text"
           name="nome-prod"
@@ -144,12 +157,16 @@
           name="preco-prod"
           id="preco-prod"
           placeholder="Preço do produto..."
+          step="0.01"
+          min="0"
         />
+        <div id="modal-btn">
+          <button type="submit" id="guardar-btn">Guardar</button>
+          <button type="button" id="apagar-btn">Apagar</button>
+        </div>
       </form>
-      <div id="modal-btn">
-        <button type="button" id="guardar-btn">Guardar</button>
-        <button type="button" id="apagar-btn">Apagar</button>
-      </div>
     </section>
+
+    <script src="tela-casa.js"></script>
   </body>
 </html>

@@ -364,6 +364,8 @@ select {
   color: #d4af37;
 }
 
+/* POP-UP/MODAL */
+
 #pop-up {
   background-color: #141313;
   border: 2px solid #444040;
@@ -375,7 +377,35 @@ select {
   align-items: center;
   gap: 20px;
   width: 365px;
-  height: 371px;
+  height: auto;
+  position: fixed;
+  z-index: 1000;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-height: 90dvh;
+  overflow-y: auto;
+  box-shadow: 0 0 0 100vmax rgba(0, 0, 0, 0.65);
+}
+
+#fechar-btn {
+  align-self: flex-end;
+  background-color: #1a1919;
+  color: #888888;
+  border: 1px solid #444040;
+  border-radius: 5px;
+  padding: 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  width: 20px;
+  height: 20px;
+}
+
+#fechar-btn svg {
+  width: 10px;
+  height: 10px;
 }
 
 #esc-img {
@@ -383,8 +413,9 @@ select {
   border: 2px solid #333030;
   border-radius: 10px;
   padding: 10px;
-  width: 317px;
-  height: 152px;
+  width: 100%;
+  height: auto;
+  min-height: 152px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -425,7 +456,7 @@ form {
 
 form input,
 form select {
-  font-size: 7px;
+  font-size: 10px;
   font-weight: normal;
   background-color: #161616;
   color: #ffffff;
@@ -436,7 +467,7 @@ form select {
 }
 
 form input::placeholder {
-  font-size: 7px;
+  font-size: 10px;
   font-weight: normal;
   color: #ffffff;
 }
@@ -449,7 +480,7 @@ form input::placeholder {
 }
 
 #modal-btn button {
-  font-size: 7px;
+  font-size: 10px;
   font-weight: normal;
   color: #ffffff;
   background-color: #262424;
