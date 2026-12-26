@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STOCKROOM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="apenas-casa">
+      <nav>
+        <ul>
+          <li>
+            <button type="button" class="ativo" id="despensa-btn">
+              Despensa
+            </button>
+          </li>
+          <li>
+            <button type="button" id="lista-compras-btn">
+              Lista de compras
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <hr />
+    <main>
+      <section id="vista-despensa">
+        <section id="despensa-main-topo">
+          <h1>STOCKROOM</h1>
+          <div id="pesquisa-e-addProduto">
+            <input
+              type="search"
+              name="procurarProduto"
+              id="procurarProduto"
+              placeholder="Procura pelo produto..."
+            />
+            <button type="button" id="addProduto">+ Produto</button>
+          </div>
+        </section>
+        <section id="despensa-produtos-lista">
+          <article class="despensa-produto">
+            <div class="editar-apagar">
+              <button
+                type="button"
+                class="apagarProduto-btn"
+                aria-label="Apagar produto"
+              >
+                <span class="material-symbols-outlined"> delete </span>
+              </button>
+              <button
+                type="button"
+                class="editarProduto-btn"
+                aria-label="Editar produto"
+              >
+                <span class="material-symbols-outlined"> edit </span>
+              </button>
+            </div>
+            <img src="" alt="" />
+            <div class="produto-texto">
+              <div class="produto-texto-topo">
+                <h2 class="nomeDoProduto">Nome do produto</h2>
+                <p class="nomeDaLoja">Loja</p>
+              </div>
+              <div class="produto-texto-fundo">
+                <select name="estadoProduto" class="estadoProduto">
+                  <option value="ok">Ok</option>
+                  <option value="faltaPouco">Falta Pouco</option>
+                  <option value="emFalta">Em Falta</option>
+                </select>
+                <strong class="precoProduto">9,99€</strong>
+              </div>
+            </div>
+          </article>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
