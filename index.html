@@ -37,7 +37,7 @@
     <hr />
     <main>
       <!-- ABA DA TELA DA DESPENSA-->
-      <section id="vista-despensa" hidden>
+      <section id="vista-despensa">
         <section id="despensa-main-topo">
           <h1>STOCKROOM</h1>
           <div id="pesquisa-e-addProduto">
@@ -87,13 +87,11 @@
         </section>
       </section>
       <!-- ABA DA LISTA DE COMPRAS -->
-      <section id="vista-lista-compras">
+      <section id="vista-lista-compras" hidden>
         <section id="lista-main-topo">
           <h1>STOCKROOM</h1>
           <nav id="lista-main-topo-botoes">
-            <ul>
-              <button type="button" id="tudo-btn" class="ativo">Tudo</button>
-            </ul>
+            <button type="button" id="tudo-btn" class="ativo">Tudo</button>
             <select name="selec-estado" id="selec-estado">
               <option value="todos" selected>Todos</option>
               <option value="apenas-falta-pouco">Falta Pouco</option>
@@ -124,5 +122,55 @@
         </footer>
       </section>
     </main>
+    <section id="vista-modal" hidden>
+      <form action="" id="info-produto">
+        <div id="form-img-prod">
+          <label for="add-imagem-produto"
+            >Escolhe uma imagem... <br /><span>(Opcional)</span></label
+          >
+          <input
+            type="file"
+            name="add-imagem-produto"
+            id="add-imagem-produto"
+            accept="image/*"
+          />
+        </div>
+        <div id="form-text-prod">
+          <input
+            type="text"
+            name="prod-nome"
+            id="prod-nome"
+            placeholder="Nome do produto..."
+          />
+          <input
+            type="text"
+            name="loja-nome"
+            id="loja-nome"
+            placeholder="Nome da loja..."
+          />
+          <select name="selec-estado-prod" id="selec-estado-prod">
+            <option value="" disabled selected>Estado do produto</option>
+            <option value="ok">Ok</option>
+            <option value="faltaPouco">Falta Pouco</option>
+            <option value="emFalta">Em Falta</option>
+          </select>
+          <input
+            type="number"
+            name="preco-prod"
+            id="preco-prod"
+            placeholder="Preço do produto..."
+            min="0"
+            step="0.01"
+            aria-label="Preço do produto..."
+          />
+          <div id="form-btn">
+            <button type="submit" id="btn-guardar-prod">Guardar</button>
+            <button type="button" id="btn-apagar-prod-info">Apagar</button>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <script src="script.js" defer></script>
   </body>
 </html>
