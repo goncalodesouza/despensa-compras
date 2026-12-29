@@ -17,6 +17,7 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <!-- TROCA DE ABAS -->
     <header class="apenas-casa">
       <nav>
         <ul>
@@ -35,7 +36,8 @@
     </header>
     <hr />
     <main>
-      <section id="vista-despensa">
+      <!-- ABA DA TELA DA DESPENSA-->
+      <section id="vista-despensa" hidden>
         <section id="despensa-main-topo">
           <h1>STOCKROOM</h1>
           <div id="pesquisa-e-addProduto">
@@ -83,6 +85,43 @@
             </div>
           </article>
         </section>
+      </section>
+      <!-- ABA DA LISTA DE COMPRAS -->
+      <section id="vista-lista-compras">
+        <section id="lista-main-topo">
+          <h1>STOCKROOM</h1>
+          <nav id="lista-main-topo-botoes">
+            <ul>
+              <button type="button" id="tudo-btn" class="ativo">Tudo</button>
+            </ul>
+            <select name="selec-estado" id="selec-estado">
+              <option value="todos" selected>Todos</option>
+              <option value="apenas-falta-pouco">Falta Pouco</option>
+            </select>
+          </nav>
+        </section>
+        <section id="lista-produtos-lista">
+          <article class="lista-produto">
+            <img src="" alt="" />
+            <div class="produto-texto">
+              <div class="produto-texto-topo">
+                <h2 class="nomeDoProduto">Nome do produto</h2>
+                <p class="nomeDaLoja">Loja</p>
+              </div>
+              <div class="produto-texto-fundo">
+                <select name="estadoProduto" class="estadoProduto">
+                  <option value="ok">Ok</option>
+                  <option value="faltaPouco">Falta Pouco</option>
+                  <option value="emFalta">Em Falta</option>
+                </select>
+                <strong class="precoProduto">9,99€</strong>
+              </div>
+            </div>
+          </article>
+        </section>
+        <footer>
+          <p id="total-preco">Total: <span id="preco-total">999,99€</span></p>
+        </footer>
       </section>
     </main>
   </body>
