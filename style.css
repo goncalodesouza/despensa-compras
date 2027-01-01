@@ -1,5 +1,252 @@
 @charset "UTF-8";
 
+* {
+  margin: 0px;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body {
   font-family: sans-serif;
+  background-color: #141313;
+  color: #fff;
+  min-height: 100vh;
+}
+
+header {
+  margin-top: 24px;
+}
+
+header nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+header nav ul li {
+  list-style: none;
+}
+
+header nav ul li button {
+  font-size: 15px;
+  font-weight: normal;
+  background-color: #1a1919;
+  color: #a0a0a0;
+  border: 1.5px solid #2c2a2a;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+header nav ul li button:hover {
+  transform: scale(1.05);
+}
+
+.ativo {
+  font-weight: bold;
+  color: #fff;
+  border: 2px solid #d4af37;
+  transform: scale(1.05);
+}
+
+hr {
+  background-color: #242222;
+  height: 2px;
+  border: none;
+  border-radius: 50px;
+  margin: 24px;
+}
+
+main {
+  margin: 0 24px;
+}
+
+#vista-despensa {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  width: 100%;
+}
+
+#despensa-main-topo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 15px;
+  width: 100%;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+#pesquisa-e-addProduto {
+  display: flex;
+  align-items: stretch;
+  gap: 15px;
+  width: 100%;
+}
+
+#procurarProduto {
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+  font-weight: normal;
+  color: #fff;
+  background-color: #1a1919;
+  border: 2px solid #2e2c2c;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+#procurarProduto::placeholder {
+  color: #888888;
+  font-size: 15px;
+}
+
+#addProduto {
+  width: 148px;
+  flex-shrink: 0;
+  white-space: nowrap;
+  font-size: 15px;
+  font-weight: bold;
+  color: #888888;
+  background-color: #1a1919;
+  border: 2px solid #2e2c2c;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+#despensa-produtos-lista {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 15px;
+}
+
+.despensa-produto {
+  background-color: #1a1919;
+  border: 2px solid #333030;
+  border-radius: 15px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  gap: 5px;
+  padding: 10px;
+}
+
+.despensa-produto img {
+  border: 2px solid #444040;
+  border-radius: 10px;
+  width: 88px;
+  height: 88px;
+}
+
+.despensa-produto-baixo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 5px;
+  min-width: 0;
+}
+
+.editar-apagar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 5px;
+}
+
+.editar-apagar span {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  color: #8e8e8e;
+}
+
+.editar-apagar button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 25px;
+  height: 25px;
+  background-color: #1a1919;
+  border: 2px solid #333030;
+  border-radius: 5px;
+}
+
+.produto-texto {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: stretch;
+}
+
+.produto-texto-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+}
+
+.produto-texto-topo-texto {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+h2 {
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.nomeDaLoja {
+  color: #8e8e8e;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.produto-texto-fundo {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+select {
+  font-size: 11px;
+  font-weight: bold;
+  padding: 2px;
+  background-color: #252323;
+  border: 1px solid #3d3a3a;
+  border-radius: 5px;
+  color: #fff;
+}
+
+#ok {
+  color: #34c759;
+}
+
+#faltaPouco {
+  color: #f5c518;
+}
+
+#emFalta {
+  color: #e30613;
+}
+
+.precoProduto {
+  font-size: 22px;
+  font-weight: bold;
+  color: #d4af37;
 }

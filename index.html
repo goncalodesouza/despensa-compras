@@ -52,35 +52,41 @@
         </section>
         <section id="despensa-produtos-lista">
           <article class="despensa-produto">
-            <div class="editar-apagar">
-              <button
-                type="button"
-                class="apagarProduto-btn"
-                aria-label="Apagar produto"
-              >
-                <span class="material-symbols-outlined"> delete </span>
-              </button>
-              <button
-                type="button"
-                class="editarProduto-btn"
-                aria-label="Editar produto"
-              >
-                <span class="material-symbols-outlined"> edit </span>
-              </button>
-            </div>
             <img src="" alt="" />
-            <div class="produto-texto">
-              <div class="produto-texto-topo">
-                <h2 class="nomeDoProduto">Nome do produto</h2>
-                <p class="nomeDaLoja">Loja</p>
-              </div>
-              <div class="produto-texto-fundo">
-                <select name="estadoProduto" class="estadoProduto">
-                  <option value="ok">Ok</option>
-                  <option value="faltaPouco">Falta Pouco</option>
-                  <option value="emFalta">Em Falta</option>
-                </select>
-                <strong class="precoProduto">9,99€</strong>
+            <div class="despensa-produto-baixo">
+              <div class="produto-texto">
+                <div class="produto-texto-topo">
+                  <div class="produto-texto-topo-texto">
+                    <h2 class="nomeDoProduto">Nome do produto</h2>
+                    <p class="nomeDaLoja">Loja</p>
+                  </div>
+                  <div class="editar-apagar">
+                    <button
+                      type="button"
+                      class="apagarProduto-btn"
+                      aria-label="Apagar produto"
+                    >
+                      <span class="material-symbols-outlined"> delete </span>
+                    </button>
+                    <button
+                      type="button"
+                      class="editarProduto-btn"
+                      aria-label="Editar produto"
+                    >
+                      <span class="material-symbols-outlined"> edit </span>
+                    </button>
+                  </div>
+                </div>
+                <div class="produto-texto-fundo">
+                  <select name="estadoProduto" class="estadoProduto">
+                    <option value="ok" id="ok">Ok</option>
+                    <option value="faltaPouco" id="faltaPouco">
+                      Falta Pouco
+                    </option>
+                    <option value="emFalta" id="emFalta">Em Falta</option>
+                  </select>
+                  <strong class="precoProduto">9,99€</strong>
+                </div>
               </div>
             </div>
           </article>
